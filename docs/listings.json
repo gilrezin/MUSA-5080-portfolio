@@ -17,10 +17,13 @@
   {
     "listing": "/assignments/index.html",
     "items": [
-      "/assignments/assign-5.html",
       "/assignments/assignment4.html",
+      "/assignments/final_project/philly-permit-prediction/writeup.html",
+      "/assignments/A6_parole_reform.html",
       "/assignments/assignment2.html",
-      "/assignments/assignment3.html"
+      "/assignments/assignment3.html",
+      "/assignments/final_challenge.html",
+      "/assignments/assign-5.html"
     ]
   }
 ]
